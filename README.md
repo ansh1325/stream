@@ -8,6 +8,8 @@
 
 **Streamify** is a production-grade full-stack language exchange platform that connects global learners for 1-on-1 real-time messaging and peer-to-peer WebRTC video calls. Built with high availability, modern UI aesthetics, and enterprise-grade security standards in mind, Streamify seamlessly handles real-time bidirectional communication, authenticated user state management, and localized partner discovery.
 
+![Streamify Live Interface Preview](docs/demo.gif)
+
 ---
 
 ## 🏗️ Architecture & System Design
