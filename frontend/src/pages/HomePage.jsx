@@ -41,12 +41,14 @@ const HomePage = () => {
 
     useEffect(() => {
   const outgoingIds = new Set();
-  if (outgoingFriendsReqs && outgoingFriendsReqs.length > 0) {
+  if (Array.isArray(outgoingFriendsReqs)) {
     outgoingFriendsReqs.forEach((req) => {
-      outgoingIds.add(req.recipient._id);
+      if (req?.recipient?._id) {
+        outgoingIds.add(req.recipient._id);
+      }
     });
-    setOutgoingRequestsIds(outgoingIds);
   }
+  setOutgoingRequestsIds(outgoingIds);
 }, [outgoingFriendsReqs]);
 
 
