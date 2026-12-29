@@ -67,11 +67,14 @@ const SignUpPage = () => {
                 <div className="space-y-3">
                   {/* FULLNAME */}
                   <div className="form-control w-full">
-                    <label className="label">
+                    <label htmlFor="signup-fullname" className="label">
                       <span className="label-text">Full Name</span>
                     </label>
                     <input
+                      id="signup-fullname"
+                      name="fullName"
                       type="text"
+                      autoComplete="name"
                       placeholder="John Doe"
                       className="input input-bordered w-full"
                       value={signupData.fullName}
@@ -81,11 +84,14 @@ const SignUpPage = () => {
                   </div>
                   {/* EMAIL */}
                   <div className="form-control w-full">
-                    <label className="label">
+                    <label htmlFor="signup-email" className="label">
                       <span className="label-text">Email</span>
                     </label>
                     <input
+                      id="signup-email"
+                      name="email"
                       type="email"
+                      autoComplete="email"
                       placeholder="john@gmail.com"
                       className="input input-bordered w-full"
                       value={signupData.email}
@@ -95,11 +101,14 @@ const SignUpPage = () => {
                   </div>
                   {/* PASSWORD */}
                   <div className="form-control w-full">
-                    <label className="label">
+                    <label htmlFor="signup-password" className="label">
                       <span className="label-text">Password</span>
                     </label>
                     <input
+                      id="signup-password"
+                      name="password"
                       type="password"
+                      autoComplete="new-password"
                       placeholder="********"
                       className="input input-bordered w-full"
                       value={signupData.password}

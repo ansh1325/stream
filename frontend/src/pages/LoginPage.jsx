@@ -56,11 +56,14 @@ const LoginPage = () => {
 
                 <div className="flex flex-col gap-3">
                   <div className="form-control w-full space-y-2">
-                    <label className="label">
+                    <label htmlFor="login-email" className="label">
                       <span className="label-text">Email</span>
                     </label>
                     <input
+                      id="login-email"
+                      name="email"
                       type="email"
+                      autoComplete="email"
                       placeholder="hello@example.com"
                       className="input input-bordered w-full"
                       value={loginData.email}
@@ -70,11 +73,14 @@ const LoginPage = () => {
                   </div>
 
                   <div className="form-control w-full space-y-2">
-                    <label className="label">
+                    <label htmlFor="login-password" className="label">
                       <span className="label-text">Password</span>
                     </label>
                     <input
+                      id="login-password"
+                      name="password"
                       type="password"
+                      autoComplete="current-password"
                       placeholder="••••••••"
                       className="input input-bordered w-full"
                       value={loginData.password}
